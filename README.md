@@ -1,6 +1,6 @@
-# legal-site — sitio legal de SysDragon
+# legal — sitio legal de SysDragon
 
-Contenido del repositorio **`sysdragon/legal`**, que publica en
+Contenido del repositorio **`sysdragon-mx/legal`**, que publica en
 **`https://legal.sysdragon.mx`** los 15 documentos legales de las primeras 5 apps.
 
 Es requisito duro de App Store y Play Store: sin una URL pública de política de
@@ -10,33 +10,29 @@ Hosting: **GitHub Pages** sirviendo el dominio propio vía `CNAME`.
 
 ---
 
-## 🔴 ESTE SITIO TODAVÍA NO SE PUEDE PUBLICAR
+## ✅ EN VIVO — publicado el 2026-07-17
 
-Los 15 documentos conservan **30 marcadores sin resolver**: `[PENDIENTE: RFC]`
-(15) y `[PENDIENTE: domicilio fiscal]` (15), uno de cada uno por documento.
+El sitio está **publicado y sirviendo por HTTPS**. Verificado:
 
-Publicar así significaría **publicar un aviso de privacidad incompleto**: la
-LFPDPPP obliga a identificar al responsable con su domicilio, y el aviso quedaría
-diciendo literalmente `[PENDIENTE: RFC]` a la vista de cualquier usuario y de los
-revisores de Apple y Google.
+- `https://legal.sysdragon.mx/` → HTTP 200, con las 5 apps y sus 15 documentos.
+- Datos fiscales del responsable (RFC y domicilio) renderizando en cada aviso.
+- Certificado emitido (Let's Encrypt vía Pages). Recuerda dejar marcado
+  **Enforce HTTPS** en Settings → Pages.
 
-**No actives GitHub Pages hasta que el dueño entregue RFC y domicilio fiscal**, se
-llenen en `<App>/legal/*.md` y se regenere el sitio.
-
-La puerta está automatizada:
+Los 30 marcadores `[PENDIENTE: RFC]` / `[PENDIENTE: domicilio fiscal]` que
+bloqueaban la publicación **ya están cerrados** en `<App>/legal/*.md`. La puerta
+sigue automatizada por si se agrega una app o se toca un documento:
 
 ```bash
-./tools/sync-legal.sh --check-publish   # falla mientras quede algún [PENDIENTE:]
+./tools/sync-legal.sh --check-publish   # falla si vuelve a quedar algún [PENDIENTE:]
 ```
-
-Correr eso **antes** de activar Pages. Si sale `OK`, se puede publicar.
 
 ---
 
 ## Fuente de verdad (regla, no sugerencia)
 
 > **La fuente de verdad de todo texto legal es `<App>/legal/*.md` en el
-> workspace. `legal-site/` es un ESPEJO GENERADO. Nunca se edita a mano.**
+> workspace. Este repo `legal/` es un ESPEJO GENERADO. Nunca se edita a mano.**
 
 Por qué en el repo de la app y no aquí: el texto legal es una **consecuencia de lo
 que hace la app**. Cuando cambian los permisos, las tablas de SQLite, la
@@ -68,7 +64,7 @@ Se evaluó y no hay forma limpia:
   app metería 5 submódulos y publicaría el código fuente entero de cada app para
   servir 3 archivos `.md`.
 - **Un generador o una Action que copie en el build** — contradice el requisito de
-  “Pages sin paso de build”.
+  "Pages sin paso de build".
 
 Como el repo del sitio tiene que ser autocontenido, la copia es **estructuralmente
 inevitable**. Lo que sí se puede eliminar es que la copia sea *manual y silenciosa*:
@@ -104,7 +100,7 @@ Por qué así:
   tiendas.
 - **Sin versión ni fecha en la ruta.** La URL siempre apunta a la versión vigente;
   la fecha va dentro del documento. Los documentos ya prometen esto por escrito
-  (“la versión vigente estará disponible en…”).
+  ("la versión vigente estará disponible en…").
 - **`aviso-privacidad` en vez de `aviso-privacidad-lfpdppp`.** La URL es de cara al
   usuario; el acrónimo de la ley no aporta nada ahí. El nombre del archivo fuente
   sí lo conserva.
@@ -125,13 +121,13 @@ El dominio propio se declara en **dos** lugares y ambos son necesarios:
 1. El archivo **`CNAME`** en la raíz de este repo (contenido: `legal.sysdragon.mx`).
    Lo lee **GitHub Pages**, no Jekyll, y es lo que le dice a GitHub qué `Host` debe
    responder con este sitio. **No borrar y no excluir de la build.**
-2. El **registro DNS** en Google Cloud DNS (ver pasos abajo).
+2. El **registro DNS** en Google Cloud DNS (ver abajo).
 
 ⚠️ **`baseurl` vale `""` porque el sitio se sirve en la raíz del dominio propio.**
 Los enlaces internos son absolutos (`/pocketbudget/...`). Si algún día se quitara el
-dominio propio, el sitio pasaría a servirse en `sysdragon.github.io/legal/` y **todos
-los enlaces internos se romperían**: habría que poner `baseurl: "/legal"` y
-regenerar. Es el precio de nombrar el repo `legal` en vez de `sysdragon.github.io`,
+dominio propio, el sitio pasaría a servirse en `sysdragon-mx.github.io/legal/` y
+**todos los enlaces internos se romperían**: habría que poner `baseurl: "/legal"` y
+regenerar. Es el precio de nombrar el repo `legal` en vez de `sysdragon-mx.github.io`,
 y es asumible porque las URLs de las tiendas apuntan al dominio propio de todos
 modos.
 
@@ -159,38 +155,45 @@ el sitio no depende de que Pages mantenga, renombre o retire un theme.
 
 ---
 
-## Pasos para publicar (👤 dueño)
+## Cómo se publicó (referencia · 2026-07-17)
 
-1. Llenar **RFC y domicilio fiscal** en los 15 `<App>/legal/*.md` (30 marcadores).
-2. `cd legal-site && ./tools/sync-legal.sh`
-3. `./tools/sync-legal.sh --check-publish` → debe decir `OK`.
-4. Crear la organización **`sysdragon`** en GitHub.
-5. Crear dentro el repo **público** **`sysdragon/legal`**, vacío.
-6. Copiar el **contenido** de `legal-site/` a la raíz del repo (incluido `CNAME`) y
-   publicar a `main` con GitHub Desktop.
-7. **DNS** en Google Cloud DNS, zona `sysdragon.mx`:
+El sitio ya está en vivo; esto queda documentado para reproducirlo o depurarlo.
+
+1. Llenar **RFC y domicilio fiscal** en los 15 `<App>/legal/*.md` (30 marcadores). ✅
+2. `cd legal && ./tools/sync-legal.sh`
+3. `./tools/sync-legal.sh --check-publish` → `OK`. ✅
+4. Organización **`sysdragon-mx`** en GitHub (el handle `sysdragon` ya estaba
+   tomado por un tercero; no afecta la URL pública, que va por dominio propio).
+5. Repo **público** **`sysdragon-mx/legal`**, con el contenido de esta carpeta en la
+   raíz (incluido `CNAME`), rama `main`.
+6. **DNS** en Google Cloud DNS, zona `sysdragon.mx`:
 
    | Campo | Valor |
    |---|---|
    | Tipo | `CNAME` |
    | Nombre | `legal` (queda `legal.sysdragon.mx.`) |
    | TTL | `3600` |
-   | Datos | `sysdragon.github.io.` ← **con punto final** |
+   | Datos | `sysdragon-mx.github.io.` ← **con punto final, con el handle de la org** |
 
-   El destino es el host Pages de la **organización** (`<org>.github.io`), **no** el
-   nombre del repo. Es correcto aunque no exista ningún repo llamado
-   `sysdragon.github.io`: GitHub enruta por el `Host` de la petición contra el
+   El destino es el host Pages de la **organización** (`sysdragon-mx.github.io`),
+   **no** el nombre del repo. Es correcto aunque no exista un repo llamado
+   `sysdragon-mx.github.io`: GitHub enruta por el `Host` de la petición contra el
    archivo `CNAME` del repo. **No se toca el apex ni los MX.**
-8. GitHub → repo `legal` → Settings → Pages → Source: **Deploy from a branch**,
-   rama `main`, carpeta `/ (root)`.
-9. En esa misma pantalla, campo **Custom domain**: `legal.sysdragon.mx` → Save.
-10. Esperar a que la verificación de DNS pase (mientras propaga puede decir *“Domain's
-    DNS record could not be verified”*; es normal). Luego marcar **Enforce HTTPS**.
-    La casilla **no aparece hasta que GitHub emite el certificado**: suele tardar
-    minutos, pero puede llegar a ~24 h. No publicar URLs `https://` en las tiendas
-    hasta que cargue con candado.
-11. Verificar que `https://legal.sysdragon.mx/pocketbudget/politica-de-privacidad/`
-    **resuelve de verdad** antes de meter la URL en cualquier ficha.
+7. GitHub → repo `legal` → Settings → Pages → Source: **Deploy from a branch**,
+   rama `main`, carpeta `/ (root)`. Pages detecta el `CNAME` y fija el Custom domain.
+8. Esperar la emisión del certificado (minutos a ~24 h) y marcar **Enforce HTTPS**.
+   No publicar URLs `https://` en las tiendas hasta que cargue con candado.
+9. Verificado: `https://legal.sysdragon.mx/pocketbudget/politica-de-privacidad/`
+   resuelve y muestra RFC + domicilio. ✅
 
 Recomendado: verificar el dominio en Settings de la organización (*Pages →
 Verified domains*) para evitar que otra cuenta pueda reclamar el subdominio.
+
+---
+
+## Cómo actualizar el sitio (después de un cambio legal)
+
+1. Edita el documento **en la fuente**: `<App>/legal/*.md` (nunca el espejo).
+2. `cd legal && ./tools/sync-legal.sh` para regenerar.
+3. `./tools/sync-legal.sh --check-publish` → debe decir `OK`.
+4. Commit + push a `sysdragon-mx/legal`; Pages redepliega solo.
