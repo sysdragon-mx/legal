@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title | default: site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
+  <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{{ '/' | relative_url }}">SysDragon</a>
+  </header>
+
+  <main class="content">
+    {%- comment -%}
+      El H1 lo aporta el propio documento Markdown. El layout NO lo repite:
+      así el texto publicado es idéntico al de la fuente en <App>/legal/.
+    {%- endcomment -%}
+    {{ content }}
+
+    {%- if page.app_slug -%}
+    <nav class="volver">
+      <a href="{{ page.app_slug | prepend: '/' | append: '/' | relative_url }}">← Documentos legales de {{ page.app }}</a>
+    </nav>
+    {%- endif -%}
+  </main>
+
+  <footer class="site-footer">
+    <p>SysDragon SAS · <a href="mailto:soporte@sysdragon.mx">soporte@sysdragon.mx</a></p>
+  </footer>
+</body>
+</html>

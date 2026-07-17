@@ -1,0 +1,35 @@
+# Sitio legal de SysDragon — https://legal.sysdragon.mx
+# GitHub Pages lo construye con Jekyll SIN paso de build propio:
+# no hay Gemfile, ni gems externas, ni plugins. Basta con activar Pages.
+#
+# El dominio propio se declara en el archivo CNAME de la raíz (lo lee Pages,
+# no Jekyll). `url` de aquí solo lo usan las plantillas.
+
+title: SysDragon
+description: Documentos legales de las aplicaciones de SysDragon SAS
+lang: es-MX
+url: https://legal.sysdragon.mx
+baseurl: ""
+
+# Kramdown con entrada GFM es el motor por omisión de GitHub Pages.
+# Se declara explícito para que el render local y el de Pages coincidan.
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# Sin theme (la clave se omite a propósito): el layout propio vive en
+# _layouts/. Así no dependemos de ninguna gem y el sitio no se rompe si
+# Pages cambia o retira sus themes incluidos.
+
+# Todas las páginas usan el mismo layout; el front matter inyectado por
+# tools/sync-legal.sh solo lleva title / permalink / provenance.
+defaults:
+  - scope:
+      path: ""
+    values:
+      layout: default
+
+exclude:
+  - README.md
+  - tools/
