@@ -10,7 +10,7 @@ source: MindPause/legal/politica-de-privacidad.md
 
 # Política de Privacidad — MindPause
 
-**Última actualización:** 8 de julio de 2026
+**Última actualización:** 3 de agosto de 2026
 
 **Responsable:** SysDragon SAS (México)
 **Aplicación:** MindPause (identificador `com.sysdragon.mindpause`)
@@ -133,13 +133,19 @@ no tiene acceso a ellos, puedes ejercer estos derechos directamente:
 
 - **Acceso:** consulta tu historial y estadísticas dentro de la app, o expórtalos
   a un archivo (sección 6).
-- **Rectificación:** edita o elimina registros individuales desde la app.
-- **Cancelación:** borra registros o desinstala la aplicación para eliminar todos
-  los datos locales.
+- **Rectificación:** al terminar una sesión puedes registrar cómo te sentiste
+  (ánimo posterior) desde la pantalla de cierre. **Las sesiones ya guardadas no
+  se editan ni se eliminan de forma individual desde la app.**
+- **Cancelación:** desinstala la aplicación para eliminar todos los datos
+  locales. MindPause no ofrece hoy borrado selectivo de sesiones ni borrado
+  total desde Ajustes; antes de desinstalar puedes exportar tu historial
+  (sección 6).
 - **Oposición:** desactiva funciones como el recordatorio local desde Ajustes.
 
-Si tienes dudas sobre el ejercicio de estos derechos, escríbenos a
-**soporte@sysdragon.mx**.
+SysDragon no conserva copia alguna de esos datos, por lo que no podemos
+consultarlos, modificarlos ni eliminarlos por ti: el ejercicio de estos derechos
+ocurre por completo en tu dispositivo. Si tienes dudas sobre cómo hacerlo,
+escríbenos a **soporte@sysdragon.mx**.
 
 ---
 

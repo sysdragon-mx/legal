@@ -10,7 +10,7 @@ source: PantryChef/legal/politica-de-privacidad.md
 
 # Política de Privacidad — PantryChef
 
-**Última actualización: 8 de julio de 2026**
+**Última actualización: 26 de agosto de 2026**
 
 Esta Política de Privacidad describe cómo la aplicación **PantryChef**
 (la "App") trata la información. Aplica a las versiones publicadas en
@@ -74,9 +74,16 @@ fotografías ni datos de pago.
 
 PantryChef solicita el **mínimo** de permisos necesarios:
 
-- **Notificaciones (opcional / opt-in):** solo se solicita si **tú activas**
-  el interruptor de recordatorios de caducidad en **Ajustes**. Si no lo
-  activas, la App nunca pide este permiso. Ver la sección 5.
+- **Notificaciones (`POST_NOTIFICATIONS`, opcional / opt-in):** solo se solicita
+  si **tú activas** el interruptor de recordatorios de caducidad en **Ajustes**.
+  Si no lo activas, la App nunca pide este permiso. Ver la sección 5.
+- **Reinicio del dispositivo (`RECEIVE_BOOT_COMPLETED`, Android):** permiso de
+  concesión automática, sin diálogo, que solo sirve para **reprogramar tus
+  recordatorios locales** después de que reinicies el teléfono.
+- **Acceso a la red (`INTERNET`, Android):** permiso técnico de concesión
+  automática, declarado por una librería estándar que la App usa para generar
+  tu archivo de exportación. **PantryChef no realiza ninguna conexión a
+  internet:** funciona por completo en modo avión.
 
 La App **no** solicita cámara, micrófono, fotos, ubicación, contactos ni
 almacenamiento externo.
@@ -105,12 +112,19 @@ normalidad; simplemente no te mostrará estos recordatorios.
 
 ## 6. Exportación de datos (acción local)
 
-PantryChef te permite **exportar** tu información (por ejemplo, en formato CSV)
-como una **acción local** que tú inicias. El archivo se genera en tu
-dispositivo y lo compartes o guardas mediante el menú de compartir de tu
-sistema operativo, según tú decidas. **SysDragon no recibe ni almacena copia
-de esos archivos.** El destino y uso del archivo exportado quedan bajo tu
-control.
+PantryChef te permite **exportar** tu información como una **acción local** que
+tú inicias, desde **Ajustes**, en dos formatos:
+
+- **JSON:** el conjunto completo de tus datos — tu despensa, tus recetas con sus
+  ingredientes y tu lista de compras.
+- **CSV:** **únicamente tu despensa** (nombre, cantidad, unidad, categoría,
+  ubicación y fecha de caducidad), en un formato compatible con hojas de
+  cálculo.
+
+En ambos casos el archivo se genera en tu dispositivo y lo compartes o guardas
+mediante el menú de compartir de tu sistema operativo, según tú decidas.
+**SysDragon no recibe ni almacena copia de esos archivos.** El destino y uso del
+archivo exportado quedan bajo tu control.
 
 ---
 
@@ -169,14 +183,20 @@ mismo puedes ejercer estos derechos directamente en la App:
 
 - **Acceso:** consulta toda tu información dentro de la App, o expórtala
   (sección 6).
-- **Rectificación:** edita cualquier producto, receta o elemento de la lista.
+- **Rectificación:** edita cualquier producto de tu despensa y cualquier receta
+  directamente en la App. Los elementos de la **lista de compras** no cuentan
+  hoy con edición: puedes marcarlos, desmarcarlos, eliminarlos y volver a
+  capturarlos.
 - **Cancelación:** elimina elementos o borra todos los datos desde **Ajustes**;
   también puedes desinstalar la App, lo que elimina la base de datos local.
 - **Oposición:** desactiva las notificaciones u otras funciones opcionales
   cuando quieras.
 
-Si además deseas presentar una solicitud formal o tienes preguntas sobre el
-ejercicio de tus derechos, escríbenos a **soporte@sysdragon.mx**.
+SysDragon no conserva copia alguna de esos datos, por lo que no podemos
+consultarlos, modificarlos ni eliminarlos por ti: el ejercicio de estos derechos
+ocurre por completo en tu dispositivo. Si además deseas presentar una solicitud
+formal o tienes preguntas sobre el ejercicio de tus derechos, escríbenos a
+**soporte@sysdragon.mx**.
 
 ---
 

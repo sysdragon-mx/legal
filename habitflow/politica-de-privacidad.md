@@ -10,7 +10,7 @@ source: HabitFlow/legal/politica-de-privacidad.md
 
 # Política de Privacidad — HabitFlow
 
-**Última actualización:** 8 de julio de 2026
+**Última actualización:** 26 de agosto de 2026
 **Aplica a:** App Store (Apple), Play Store (Google) y sitio web.
 **Aplicación:** HabitFlow (identificador `com.sysdragon.habitflow`), versión 1.0.0.
 
@@ -61,7 +61,7 @@ SysDragon **no tiene acceso** a esta información. Si desinstalas la app o borra
 sus datos desde los ajustes del sistema operativo, esta información se elimina de
 tu dispositivo de forma permanente.
 
-## 4. Notificaciones (recordatorios locales)
+## 4. Notificaciones (recordatorios locales) y permisos
 
 HabitFlow puede enviarte **recordatorios de tus hábitos**. Estos recordatorios
 son **notificaciones locales**:
@@ -71,19 +71,43 @@ son **notificaciones locales**:
   nuestro ni por servidores de terceros.
 - **No recopilamos** ninguna información al respecto.
 
-En iOS, el sistema operativo te pedirá permiso para mostrar notificaciones la
-primera vez; puedes concederlo o negarlo, y cambiarlo cuando quieras desde los
-ajustes del sistema. La app **no solicita permisos sensibles** adicionales en su
-manifiesto (la lista de permisos de Android está vacía).
+**Tanto en Android (versión 13 y posteriores) como en iOS**, el sistema operativo
+te pedirá permiso para mostrar notificaciones la primera vez que actives un
+recordatorio; puedes concederlo o negarlo, y cambiarlo cuando quieras desde los
+ajustes del sistema. Negarlo no limita ninguna otra función de la app.
 
-## 5. Exportación de datos (CSV)
+**Permisos.** En Android, HabitFlow declara únicamente los siguientes permisos, y
+ninguno de ellos da acceso a información personal tuya:
 
-HabitFlow te permite **exportar tus datos a un archivo CSV** como una acción
-**local** que tú inicias. El archivo se genera en tu dispositivo y tú decides
-qué hacer con él (por ejemplo, compartirlo mediante las opciones que ofrezca tu
-sistema operativo). SysDragon **no recibe ni procesa** ese archivo. Los campos
-de texto se sanitizan antes de la exportación para prevenir la ejecución de
-fórmulas al abrir el CSV en hojas de cálculo.
+- **Notificaciones** (`POST_NOTIFICATIONS`): para mostrarte los recordatorios que
+  tú actives. Es el único que el sistema te pide de forma explícita.
+- **Reprogramar tras el reinicio** (`RECEIVE_BOOT_COMPLETED`): para que tus
+  recordatorios sigan programados después de que reinicies el dispositivo.
+- **Acceso a la red** (`INTERNET`): lo declara una de las librerías que la app
+  usa para generar el archivo cuando exportas tus datos. **HabitFlow no lo
+  utiliza:** la app no realiza ninguna conexión a internet.
+
+HabitFlow **no solicita** acceso a tu ubicación, contactos, cámara, micrófono,
+fotos, calendario ni al almacenamiento compartido del dispositivo. En iOS, el
+único permiso que la app pide es el de notificaciones.
+
+## 5. Exportación de datos (CSV y JSON)
+
+HabitFlow te permite **exportar tus datos a un archivo**, en dos formatos que tú
+eliges desde los Ajustes de la app:
+
+- **CSV:** una fila por registro de cumplimiento (hábito, fecha, progreso, meta y
+  si se cumplió). Los campos de texto se sanitizan antes de la exportación para
+  prevenir la ejecución de fórmulas al abrir el archivo en una hoja de cálculo.
+- **JSON:** el conjunto completo de tus datos locales — tus hábitos con toda su
+  configuración y todos tus registros de cumplimiento. Es el **más exhaustivo**
+  de los dos formatos.
+
+En ambos casos se trata de una acción **local** que tú inicias. El archivo se
+genera en tu dispositivo y tú decides qué hacer con él (por ejemplo, compartirlo
+mediante las opciones que ofrezca tu sistema operativo). SysDragon **no recibe ni
+procesa** ese archivo. A partir del momento en que lo compartes, su manejo queda
+bajo tu control y sujeto a las políticas de la app o el servicio que elijas.
 
 ## 6. Con quién se comparten tus datos
 
@@ -111,8 +135,10 @@ Oposición (ARCO)**:
 - **Oposición:** puedes dejar de usar cualquier función (por ejemplo, desactivar
   los recordatorios) en los ajustes de la app.
 
-Si tienes dudas sobre el ejercicio de estos derechos, escríbenos a
-**soporte@sysdragon.mx**.
+SysDragon no conserva copia alguna de esos datos, por lo que no podemos
+consultarlos, modificarlos ni eliminarlos por ti: el ejercicio de estos derechos
+ocurre por completo en tu dispositivo. Si tienes dudas sobre cómo hacerlo,
+escríbenos a **soporte@sysdragon.mx**.
 
 ## 9. Seguridad
 

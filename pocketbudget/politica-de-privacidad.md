@@ -10,7 +10,7 @@ source: PocketBudget/legal/politica-de-privacidad.md
 
 # Política de Privacidad — PocketBudget
 
-**Última actualización:** 8 de julio de 2026
+**Última actualización:** 26 de agosto de 2026
 
 Esta Política de Privacidad describe cómo la aplicación móvil **PocketBudget — Finanzas** ("la App", "PocketBudget") trata la información cuando la usas. La App es desarrollada y distribuida por **SysDragon SAS** ("SysDragon", "nosotros"), sociedad constituida en México.
 
@@ -54,7 +54,7 @@ Al exportar, la App genera el archivo en tu dispositivo y abre el menú de compa
 
 - No solicitamos ni almacenamos nombre, correo, teléfono ni identificadores de cuenta: **la App no requiere registro ni inicio de sesión**.
 - No usamos servicios de analítica ni de publicidad dentro de la App.
-- No accedemos a tu ubicación, contactos, cámara ni micrófono. La App **no solicita permisos** del sistema (en Android, la lista de permisos está vacía).
+- No accedemos a tu ubicación, contactos, cámara, micrófono, fotos ni al almacenamiento compartido del dispositivo. La App **no te pide ningún permiso** durante su uso: en Android, el único permiso que declara el paquete instalable es el de acceso a la red (`INTERNET`), que el sistema concede automáticamente y que proviene de una librería estándar usada para generar tu archivo de exportación. **PocketBudget no realiza ninguna conexión a internet.** En iOS, la App no solicita ningún permiso.
 - No recopilamos datos financieros en servidores: tu información financiera vive solo en tu dispositivo.
 
 ---
@@ -79,16 +79,16 @@ PocketBudget es una herramienta de finanzas personales de uso general y no está
 
 ## 8. Tus derechos (Derechos ARCO)
 
-Como los datos se almacenan localmente en tu dispositivo, **tú tienes control directo y total** sobre ellos: puedes consultarlos, editarlos, exportarlos o eliminarlos en cualquier momento desde la propia App.
+Como los datos se almacenan localmente en tu dispositivo, **tú tienes control directo y total** sobre ellos: puedes consultarlos, editarlos, exportarlos y eliminarlos en cualquier momento desde la propia App. SysDragon no conserva copia alguna, por lo que no podemos consultar, modificar ni eliminar esos datos por ti.
 
 Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP) de México, tienes derecho a **Acceder, Rectificar, Cancelar y Oponerte** al tratamiento de tus datos personales (derechos ARCO):
 
 - **Acceso:** consulta tus registros directamente en la App.
-- **Rectificación:** edita cualquier transacción o categoría en la App.
-- **Cancelación:** elimina transacciones, categorías o desinstala la App para borrar los datos locales.
+- **Rectificación:** **edita cualquier transacción** —monto, tipo, categoría, fecha y nota— tocándola en el Dashboard, y edita tus categorías (nombre, icono y color) desde la pantalla Categorías.
+- **Cancelación:** elimina transacciones manteniéndolas pulsadas en el Dashboard, elimina las categorías que hayas creado (las 12 categorías predeterminadas no se pueden eliminar), o desinstala la App para borrar todos los datos locales.
 - **Oposición:** al no existir tratamiento de datos en servidor, no hay tratamiento al cual oponerse; aun así, puedes contactarnos.
 
-Para cualquier duda sobre estos derechos, escríbenos al contacto de la sección 9. El aviso de privacidad conforme a la LFPDPPP está disponible en el archivo `aviso-privacidad-lfpddpp.md` y en nuestro sitio web.
+Para cualquier duda sobre estos derechos, escríbenos al contacto de la sección 9. El aviso de privacidad conforme a la LFPDPPP está disponible en https://legal.sysdragon.mx/pocketbudget/aviso-privacidad/.
 
 ---
 

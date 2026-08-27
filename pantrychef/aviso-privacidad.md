@@ -10,7 +10,7 @@ source: PantryChef/legal/aviso-privacidad-lfpdppp.md
 
 # Aviso de Privacidad Simplificado — PantryChef
 
-**Última actualización: 8 de julio de 2026**
+**Última actualización: 26 de agosto de 2026**
 
 En cumplimiento de la Ley Federal de Protección de Datos Personales en Posesión
 de los Particulares (**LFPDPPP**) y su Reglamento, se pone a tu disposición el
@@ -70,11 +70,17 @@ consentimiento. Como tus datos residen únicamente en tu dispositivo, puedes
 ejercerlos directamente en la App:
 
 - **Acceso:** consultar o exportar tu información desde la App.
-- **Rectificación:** editar cualquier registro.
+- **Rectificación:** editar cualquier producto de la despensa o receta desde la
+  App. Los elementos de la lista de compras se corrigen eliminándolos y
+  capturándolos de nuevo.
 - **Cancelación:** eliminar registros, borrar todos los datos desde **Ajustes**
   o desinstalar la App.
 - **Oposición / revocación:** desactivar funciones opcionales como las
   notificaciones.
+
+SysDragon no conserva copia alguna de esos datos, por lo que no podemos
+consultarlos, modificarlos ni eliminarlos por ti: el ejercicio de estos derechos
+ocurre por completo en tu dispositivo.
 
 Para solicitudes formales o dudas, escribe a **soporte@sysdragon.mx** con el
 asunto "ARCO — PantryChef".
