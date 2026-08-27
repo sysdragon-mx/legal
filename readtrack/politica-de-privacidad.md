@@ -10,7 +10,7 @@ source: ReadTrack/legal/politica-de-privacidad.md
 
 # Política de Privacidad — ReadTrack
 
-**Última actualización:** 8 de julio de 2026
+**Última actualización:** 26 de agosto de 2026
 **Aplica a:** aplicación ReadTrack en App Store (Apple) y Play Store (Google), y al sitio web oficial de SysDragon.
 
 ## 1. Responsable
@@ -45,12 +45,17 @@ La información que tú capturas se guarda **exclusivamente en el almacenamiento
 - **No** recopilamos datos personales identificables (nombre, correo, teléfono, ubicación).
 - **No** usamos analítica, telemetría, publicidad ni herramientas de seguimiento.
 - **No** usamos cookies ni identificadores de rastreo.
-- **No** solicitamos permisos del sistema: en Android la app se instala **sin permisos** y en iOS **no accede a cámara, fotos, contactos, ubicación ni notificaciones**.
+- **No** te pedimos ningún permiso durante el uso de la app. En Android, el único permiso que declara el paquete instalable es el de acceso a la red (`INTERNET`), que el sistema concede automáticamente y que proviene de una librería estándar usada para generar tu archivo de exportación; **la app no realiza ninguna conexión a internet**. No se declaran permisos de cámara, micrófono, fotos, contactos, ubicación, almacenamiento externo ni notificaciones. En iOS **no accede a cámara, fotos, contactos, ubicación ni notificaciones**.
 - **No** hay reportes de fallos (crash reporting) en línea.
 
 ## 5. Exportar tu información
 
-ReadTrack te permite **exportar tu biblioteca a un archivo (CSV)** como una acción **local**: el archivo se genera en tu dispositivo y tú decides si lo compartes o guardas mediante las opciones que ofrece tu propio sistema operativo. SysDragon no recibe ni ve ese archivo en ningún momento. Lo que hagas con el archivo exportado queda bajo tu control.
+ReadTrack te permite **exportar tu información a un archivo** como una acción **local**, en dos formatos que tú eliges desde Ajustes:
+
+- **CSV:** una fila por libro de tu biblioteca.
+- **JSON:** el conjunto completo de tus datos, incluidos tus libros y **todo tu historial de avances de lectura**.
+
+En ambos casos el archivo se genera en tu dispositivo y tú decides si lo compartes o guardas mediante las opciones que ofrece tu propio sistema operativo. SysDragon no recibe ni ve ese archivo en ningún momento. Lo que hagas con el archivo exportado queda bajo tu control.
 
 ## 6. Con quién compartimos tus datos
 
@@ -80,11 +85,11 @@ Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los
 
 Como todos los datos de ReadTrack viven **solo en tu dispositivo**, tú ejerces estos derechos de forma directa e inmediata dentro de la app:
 
-- **Acceso y Rectificación:** consulta y edita cualquier libro, progreso o meta desde la app.
-- **Cancelación:** elimina un libro o borra toda tu biblioteca desde Ajustes; también puedes desinstalar la app para eliminar la base de datos local.
+- **Acceso y Rectificación:** consulta y edita desde la app el título, el autor, el total de páginas, la página actual, el color y el icono de cualquier libro, la calificación de los libros terminados y tu meta anual del año en curso. El progreso se corrige registrando un nuevo avance o eliminando entradas del historial del libro; **las entradas del historial no se editan una vez guardadas**. También puedes obtener una copia completa de tu información mediante la exportación descrita en la sección 5.
+- **Cancelación:** elimina un libro (con todo su historial) desde su ficha, o usa **Ajustes → Eliminar todos mis datos** para borrar todos tus libros, su historial y tus metas anuales. Las preferencias básicas de la app (idioma, orden y el estado de la bienvenida) se conservan; para eliminar absolutamente todo, desinstala la app.
 - **Oposición:** al no existir tratamiento en servidor, no hay procesamiento al que oponerse.
 
-Si tienes dudas sobre el ejercicio de estos derechos, escríbenos a **soporte@sysdragon.mx**.
+SysDragon no conserva copia alguna de esos datos, por lo que no podemos consultarlos, modificarlos ni eliminarlos por ti: el ejercicio de estos derechos ocurre por completo en tu dispositivo. Si tienes dudas sobre cómo hacerlo, escríbenos a **soporte@sysdragon.mx**.
 
 ## 11. Seguridad
 

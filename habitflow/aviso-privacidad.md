@@ -13,7 +13,7 @@ source: HabitFlow/legal/aviso-privacidad-lfpdppp.md
 *(Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los
 Particulares — LFPDPPP — y su Reglamento)*
 
-**Última actualización:** 8 de julio de 2026
+**Última actualización:** 26 de agosto de 2026
 **Aplicación:** HabitFlow (`com.sysdragon.habitflow`)
 
 ---
@@ -40,12 +40,23 @@ que la app funcione: llevar el control de sus hábitos, calcular rachas y mostra
 recordatorios locales. No existen finalidades secundarias, ni mercadotecnia, ni
 elaboración de perfiles.
 
-## Recordatorios y exportación
+## Recordatorios, permisos y exportación
 
 - Los **recordatorios** son **notificaciones locales** programadas en su
-  dispositivo; no son notificaciones push y no pasan por ningún servidor.
-- La **exportación a CSV** es una acción local que usted inicia; el archivo se
-  genera en su dispositivo y SysDragon no lo recibe.
+  dispositivo; no son notificaciones push y no pasan por ningún servidor. Tanto
+  en Android 13 y posteriores como en iOS, el sistema operativo le pedirá
+  permiso para mostrarlas la primera vez que active un recordatorio.
+- **Permisos:** en Android la app declara únicamente el permiso de
+  notificaciones (`POST_NOTIFICATIONS`), el de reprogramar los recordatorios
+  tras reiniciar el dispositivo (`RECEIVE_BOOT_COMPLETED`) y el de acceso a la
+  red (`INTERNET`), este último declarado por una librería de terceros y no
+  utilizado por la app, que no realiza conexiones a internet. Ninguno da acceso
+  a información personal. La app **no solicita** ubicación, contactos, cámara,
+  micrófono, fotos ni calendario.
+- La **exportación de datos** —disponible en formato **CSV** y en formato
+  **JSON**, este último con el conjunto completo de sus hábitos y registros— es
+  una acción local que usted inicia; el archivo se genera en su dispositivo y
+  SysDragon no lo recibe.
 
 ## Transferencias
 
@@ -58,8 +69,11 @@ Usted tiene derecho a **Acceder, Rectificar, Cancelar u Oponerse (ARCO)** al
 tratamiento de sus datos. Dado que todos los datos residen en su dispositivo,
 puede ejercerlos directamente: consultarlos, editarlos o eliminarlos desde la
 app, o borrarlos por completo desinstalando la aplicación o limpiando sus datos
-desde los ajustes del sistema operativo. Para cualquier aclaración sobre sus
-derechos ARCO, escriba a **soporte@sysdragon.mx**.
+desde los ajustes del sistema operativo. SysDragon no conserva copia alguna de
+esos datos, por lo que no puede consultarlos, modificarlos ni eliminarlos por
+usted: el ejercicio de estos derechos ocurre por completo en su dispositivo.
+Para cualquier aclaración sobre sus derechos ARCO, escriba a
+**soporte@sysdragon.mx**.
 
 ## Cambios al aviso
 

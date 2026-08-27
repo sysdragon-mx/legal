@@ -10,7 +10,7 @@ source: HabitFlow/legal/terminos-de-servicio.md
 
 # Términos de Servicio — HabitFlow
 
-**Última actualización:** 8 de julio de 2026
+**Última actualización:** 26 de agosto de 2026
 **Aplica a:** App Store (Apple), Play Store (Google) y sitio web.
 **Aplicación:** HabitFlow (`com.sysdragon.habitflow`), versión 1.0.0.
 
@@ -34,7 +34,8 @@ sociedad constituida en México.
 HabitFlow es una aplicación **offline-first** para el seguimiento de hábitos.
 Permite crear hábitos, registrar su cumplimiento diario (check-ins), calcular
 rachas, ver estadísticas básicas, recibir **recordatorios locales** y **exportar
-sus datos a CSV**. Todos los datos se almacenan **localmente en su dispositivo**;
+sus datos a CSV o a JSON**. Todos los datos se almacenan **localmente en su
+dispositivo**;
 la App no requiere cuenta ni conexión a servidores para funcionar en su versión
 gratuita.
 
@@ -93,7 +94,8 @@ por la legislación aplicable, SysDragon no será responsable por daños indirec
 incidentales o consecuentes, ni por la **pérdida de datos** derivada del uso o
 imposibilidad de uso de la App, fallas del dispositivo, desinstalación o borrado
 de datos. **Usted es responsable de resguardar sus datos** (por ejemplo, mediante
-la función de exportación a CSV). Nada en estos Términos limita responsabilidades
+las funciones de exportación a CSV o a JSON). Nada en estos Términos limita
+responsabilidades
 que no puedan excluirse conforme a la ley.
 
 ## 9. Privacidad

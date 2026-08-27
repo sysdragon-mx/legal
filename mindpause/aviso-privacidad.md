@@ -13,7 +13,7 @@ source: MindPause/legal/aviso-privacidad-lfpdppp.md
 **Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los
 Particulares (LFPDPPP)**
 
-**Última actualización:** 8 de julio de 2026
+**Última actualización:** 3 de agosto de 2026
 
 ---
 
@@ -67,10 +67,17 @@ ARCO) al tratamiento de sus datos. Dado que los datos residen únicamente en su
 dispositivo y SysDragon SAS no tiene acceso a ellos, el usuario ejerce estos
 derechos de forma directa:
 
-- **Acceso / Rectificación:** consultando o editando registros en la app.
-- **Cancelación:** eliminando registros o desinstalando la app (borra todos los
-  datos locales).
+- **Acceso:** consultando su historial y estadísticas en la app, o exportándolos
+  a un archivo.
+- **Rectificación:** registrando su ánimo posterior al terminar una sesión. Las
+  sesiones ya guardadas no se editan de forma individual en la app.
+- **Cancelación:** desinstalando la app, lo que borra todos los datos locales.
+  No existe hoy borrado selectivo de sesiones dentro de la app.
 - **Oposición:** desactivando funciones como el recordatorio local en Ajustes.
+
+SysDragon no conserva copia alguna de esos datos, por lo que no puede
+consultarlos, modificarlos ni eliminarlos por cuenta del usuario: el ejercicio de
+estos derechos ocurre por completo en el dispositivo.
 
 Para dudas sobre el ejercicio de derechos ARCO: **soporte@sysdragon.mx**.
 

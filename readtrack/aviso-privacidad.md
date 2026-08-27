@@ -10,7 +10,7 @@ source: ReadTrack/legal/aviso-privacidad-lfpdppp.md
 
 # Aviso de Privacidad Simplificado — ReadTrack
 
-**Última actualización:** 8 de julio de 2026
+**Última actualización:** 26 de agosto de 2026
 
 En cumplimiento de la **Ley Federal de Protección de Datos Personales en Posesión de los Particulares (LFPDPPP)** y su Reglamento, se pone a tu disposición el presente aviso de privacidad.
 
@@ -27,7 +27,9 @@ En cumplimiento de la **Ley Federal de Protección de Datos Personales en Posesi
 
 ReadTrack es una aplicación **offline-first** para registrar tu lectura (libros, progreso por página, historial y meta anual). **No recabamos datos personales.** Toda la información que capturas (títulos, autores, progreso, metas y calificaciones) se almacena **únicamente en tu dispositivo**, en una base de datos local. SysDragon **no recibe, no almacena en servidores ni comparte** dicha información con terceros.
 
-La app **no accede a cámara, galería, fotos, ubicación, contactos ni notificaciones**, y se instala **sin permisos** en Android. Las portadas de los libros se generan con color e icono, **sin imágenes ni archivos externos**.
+La app **no accede a cámara, galería, fotos, ubicación, contactos ni notificaciones**, y **no te solicita ningún permiso** durante su uso. En Android, el paquete instalable declara únicamente el permiso de acceso a la red (`INTERNET`), de concesión automática y proveniente de una librería estándar; la app no realiza conexiones a internet. Las portadas de los libros se generan con color e icono, **sin imágenes ni fotografías**.
+
+**Portabilidad.** Puedes obtener una copia de tu información en cualquier momento desde **Ajustes**, en formato **CSV** o **JSON** (este último incluye todo tu historial de lectura). El archivo se genera en tu dispositivo; SysDragon no lo recibe ni lo conserva.
 
 ## Transferencias
 
@@ -35,7 +37,9 @@ La app **no accede a cámara, galería, fotos, ubicación, contactos ni notifica
 
 ## Derechos ARCO
 
-Tienes derecho a **Acceder, Rectificar, Cancelar u Oponerte** (derechos ARCO) al tratamiento de tus datos. Dado que la información reside solo en tu dispositivo, puedes ejercer estos derechos directamente desde la app: consultando y editando tus registros (Acceso y Rectificación), eliminando libros o borrando toda tu biblioteca desde Ajustes, o desinstalando la app (Cancelación). Al no existir tratamiento en servidor, no hay procesamiento al cual oponerse.
+Tienes derecho a **Acceder, Rectificar, Cancelar u Oponerte** (derechos ARCO) al tratamiento de tus datos. Dado que la información reside solo en tu dispositivo, puedes ejercer estos derechos directamente desde la app: consultando tus registros y editando tus libros y tu meta anual (Acceso y Rectificación; el progreso se corrige registrando un nuevo avance o eliminando entradas del historial, que no son editables), eliminando libros o borrando todos tus libros, su historial y tus metas anuales desde Ajustes —las preferencias básicas de la app se conservan—, o desinstalando la app para borrarlo todo (Cancelación). Al no existir tratamiento en servidor, no hay procesamiento al cual oponerse.
+
+SysDragon no conserva copia alguna de esos datos, por lo que no podemos consultarlos, modificarlos ni eliminarlos por ti: el ejercicio de estos derechos ocurre por completo en tu dispositivo.
 
 Para cualquier consulta relacionada con tus datos personales o el ejercicio de tus derechos ARCO, escríbenos a **soporte@sysdragon.mx**.
 
