@@ -10,7 +10,7 @@ source: PocketBudget/legal/politica-de-privacidad.md
 
 # Política de Privacidad — PocketBudget
 
-**Última actualización:** 26 de agosto de 2026
+**Última actualización:** 4 de noviembre de 2026
 
 Esta Política de Privacidad describe cómo la aplicación móvil **PocketBudget — Finanzas** ("la App", "PocketBudget") trata la información cuando la usas. La App es desarrollada y distribuida por **SysDragon SAS** ("SysDragon", "nosotros"), sociedad constituida en México.
 
@@ -22,9 +22,11 @@ Esta política aplica a la App distribuida a través de **Apple App Store** y **
 
 **PocketBudget no recopila tus datos personales.**
 
-Toda la información que registras en la App (tus transacciones, categorías y preferencias) se almacena **únicamente de forma local en tu dispositivo**. No enviamos esa información a ningún servidor, no la almacenamos en la nube y **no la compartimos con terceros**.
+Toda la información que registras en la App (tus transacciones, categorías y preferencias) se guarda **de forma local en tu dispositivo**. La App no envía esa información a servidores de SysDragon ni de terceros, nosotros no la almacenamos en ninguna nube y **no la compartimos con terceros**.
 
 PocketBudget funciona 100% sin conexión (offline-first). En la versión gratuita, la App **no se comunica con ningún servidor** de SysDragon ni de terceros para operar.
+
+**Respaldo del sistema operativo.** Si tienes activado el respaldo de tu dispositivo (copia de seguridad de iCloud en iOS o de Google en Android), el sistema operativo puede incluir los datos de la App en ese respaldo y restaurarlos en otro dispositivo. Ese respaldo lo gestionan Apple o Google bajo tu cuenta y conforme a sus propias políticas; SysDragon no tiene acceso a él. Puedes administrarlo o desactivarlo desde la configuración de respaldo de tu dispositivo.
 
 ---
 
@@ -55,7 +57,7 @@ Al exportar, la App genera el archivo en tu dispositivo y abre el menú de compa
 - No solicitamos ni almacenamos nombre, correo, teléfono ni identificadores de cuenta: **la App no requiere registro ni inicio de sesión**.
 - No usamos servicios de analítica ni de publicidad dentro de la App.
 - No accedemos a tu ubicación, contactos, cámara, micrófono, fotos ni al almacenamiento compartido del dispositivo. La App **no te pide ningún permiso** durante su uso: en Android, el único permiso que declara el paquete instalable es el de acceso a la red (`INTERNET`), que el sistema concede automáticamente y que proviene de una librería estándar usada para generar tu archivo de exportación. **PocketBudget no realiza ninguna conexión a internet.** En iOS, la App no solicita ningún permiso.
-- No recopilamos datos financieros en servidores: tu información financiera vive solo en tu dispositivo.
+- No recopilamos datos financieros en servidores: tu información financiera se guarda en tu dispositivo y SysDragon no tiene acceso a ella.
 
 ---
 
@@ -67,7 +69,7 @@ Al exportar, la App genera el archivo en tu dispositivo y abre el menú de compa
 
 ## 6. Seguridad
 
-Como tus datos se almacenan localmente, su protección depende también de la seguridad de tu propio dispositivo (bloqueo de pantalla, cifrado del sistema, cuidado de accesos). Te recomendamos mantener tu dispositivo protegido. Si desinstalas la App, los datos almacenados localmente por la App se eliminan del dispositivo según el comportamiento del sistema operativo.
+Como tus datos se almacenan localmente, su protección depende también de la seguridad de tu propio dispositivo (bloqueo de pantalla, cifrado del sistema, cuidado de accesos). Te recomendamos mantener tu dispositivo protegido. Si desinstalas la App, los datos almacenados localmente por la App se eliminan del dispositivo según el comportamiento del sistema operativo; las copias que existan en el respaldo de tu dispositivo (ver sección 1) se administran desde la configuración de ese respaldo.
 
 ---
 
