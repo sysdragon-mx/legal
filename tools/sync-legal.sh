@@ -14,23 +14,53 @@
 #   ./tools/sync-legal.sh --check-publish Falla si queda algún [PENDIENTE:].
 #                                         Es la puerta antes de activar Pages.
 #
-# Por omisión asume que legal-site/ vive dentro del workspace. Si se corre desde
-# un clon suelto del repo sysdragon.github.io, hay que pasar la ruta:
-#   WORKSPACE=/ruta/al/workspace ./tools/sync-legal.sh
+# MULTI-VERTICAL desde el 2026-08-27. Antes derivaba WORKSPACE como el padre del
+# repo y llevaba las 5 apps escritas a mano; eso ataba el sitio legal a una sola
+# vertical y a una sola ubicación. Ahora descubre: recorre los hermanos de la raíz
+# de SysDragon buscando `vertical.json`, lee el `productos.json` de cada vertical e
+# incluye TODO producto que tenga documentos en `<Producto>/legal/`. Apps, Games y
+# lo que venga entran solos, sin tocar este archivo.
+#
+#   SYSDRAGON_ROOT=/ruta ./tools/sync-legal.sh   # si se corre desde un clon suelto
 #
 set -euo pipefail
 
 SITE_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
-WORKSPACE="${WORKSPACE:-$(cd "$SITE_DIR/.." && pwd)}"
+RAIZ="${SYSDRAGON_ROOT:-$(cd "$SITE_DIR/../.." && pwd)}"
 
-# App:slug — el orden es el del portafolio (CLAUDE.md).
-APPS=(
-  "PocketBudget:pocketbudget"
-  "HabitFlow:habitflow"
-  "MindPause:mindpause"
-  "ReadTrack:readtrack"
-  "PantryChef:pantrychef"
-)
+# ruta_vertical <Producto> — imprime el directorio de la vertical que lo contiene.
+ruta_vertical() {
+  local prod="$1" v
+  for v in "$RAIZ"/*/; do
+    [[ -f "${v}vertical.json" ]] || continue
+    [[ -d "${v}${prod}/legal" ]] && { printf '%s' "${v%/}"; return 0; }
+  done
+  return 1
+}
+
+# App:slug — el orden lo marca el registro de cada vertical, no este archivo.
+APPS=()
+while IFS= read -r linea; do
+  [[ -n "$linea" ]] && APPS+=("$linea")
+done < <(node -e '
+  const {readdirSync,readFileSync,existsSync}=require("fs"), {join}=require("path");
+  const raiz=process.argv[1];
+  for (const d of readdirSync(raiz,{withFileTypes:true}).filter(e=>e.isDirectory())) {
+    const vdir=join(raiz,d.name);
+    if (!existsSync(join(vdir,"vertical.json"))) continue;
+    const cfg=JSON.parse(readFileSync(join(vdir,"vertical.json"),"utf8"));
+    const reg=join(vdir,cfg.registro||"productos.json");
+    if (!existsSync(reg)) continue;
+    for (const p of (JSON.parse(readFileSync(reg,"utf8")).productos||[]))
+      if (existsSync(join(vdir,p.id,"legal")))
+        console.log(p.id+":"+(p.slug||p.id.toLowerCase()));
+  }
+' "$RAIZ")
+
+if [[ ${#APPS[@]} -eq 0 ]]; then
+  echo "ERROR: ningún producto con documentos legales bajo $RAIZ/*/<Producto>/legal/" >&2
+  exit 1
+fi
 
 # archivo-origen:slug-de-url:etiqueta
 DOCS=(
@@ -67,6 +97,7 @@ genera() {
 
   for par in "${APPS[@]}"; do
     local app="${par%%:*}" slug="${par##*:}"
+    local vdir; vdir="$(ruta_vertical "$app")"
 
     # --- Entrada de la app en el índice raíz ---
     # Markdown puro a propósito: nada de HTML embebido ni de atributos
@@ -105,7 +136,7 @@ genera() {
     # --- Los 3 documentos ---
     for d in "${DOCS[@]}"; do
       IFS=':' read -r origen dslug etiqueta <<< "$d"
-      local ruta_origen="$WORKSPACE/$app/legal/$origen"
+      local ruta_origen="$vdir/$app/legal/$origen"
 
       if [[ ! -f "$ruta_origen" ]]; then
         echo "ERROR: no existe la fuente $ruta_origen" >&2
@@ -134,9 +165,10 @@ cuenta_pendientes() {
   local n=0
   for par in "${APPS[@]}"; do
     local app="${par%%:*}"
+    local vdir; vdir="$(ruta_vertical "$app")"
     for d in "${DOCS[@]}"; do
       local origen="${d%%:*}"
-      local f="$WORKSPACE/$app/legal/$origen"
+      local f="$vdir/$app/legal/$origen"
       [[ -f "$f" ]] || continue
       local c
       c=$(grep -o '\[PENDIENTE:[^]]*\]' "$f" 2>/dev/null | wc -l | tr -d ' ')
@@ -181,7 +213,7 @@ case "$modo" in
       echo "BLOQUEADO: quedan $p marcadores [PENDIENTE:] en los documentos legales." >&2
       echo "Publicar así sería publicar un aviso de privacidad incompleto." >&2
       echo >&2
-      grep -rn '\[PENDIENTE:[^]]*\]' "$WORKSPACE"/*/legal/*.md >&2 || true
+      grep -rn '\[PENDIENTE:[^]]*\]' "$RAIZ"/*/*/legal/*.md >&2 || true
       exit 1
     fi
     echo "OK: no quedan marcadores [PENDIENTE:]. El sitio es publicable."
@@ -189,7 +221,7 @@ case "$modo" in
 
   sync)
     genera "$SITE_DIR"
-    echo "Sitio regenerado desde $WORKSPACE/<App>/legal/"
+    echo "Sitio regenerado desde $RAIZ/<vertical>/<Producto>/legal/"
     p="$(cuenta_pendientes)"
     if [[ "$p" -ne 0 ]]; then
       echo
