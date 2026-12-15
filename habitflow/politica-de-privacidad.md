@@ -33,16 +33,13 @@ tratamiento de tus datos personales en relación con la aplicación **HabitFlow*
 
 HabitFlow es una aplicación **offline-first**:
 
-- **No recopilamos ningún dato personal:** la App no envía tus datos a
-  SysDragon ni a terceros.
+- **No recopilamos ningún dato personal:** la App no envía tus datos a SysDragon ni a terceros; solo si compras Premium se comunica con Google Play (sección 10).
 - **Tus datos se guardan localmente en tu dispositivo.**
 - **No compartimos, vendemos ni transferimos tus datos a nadie.**
 - **No usamos servidores, cuentas, inicio de sesión, analítica, publicidad ni
   rastreadores.**
 - **HabitFlow Premium** (opcional, solo Android) se compra a través de
-  **Google Play**: SysDragon no procesa el pago ni recibe tus datos de pago, y
-  los datos de la compra que Google Play le entrega a la App se guardan solo
-  en tu dispositivo (sección 10).
+  **Google Play**: SysDragon no procesa el pago ni recibe tus datos de pago, y los datos de la compra que Google Play le entrega a la App se guardan en tu dispositivo y no se envían a SysDragon (sección 10).
 
 No necesitas crear una cuenta ni proporcionar correo, nombre ni ningún dato
 identificativo para usar HabitFlow.
@@ -128,15 +125,14 @@ bajo tu control y sujeto a las políticas de la app o el servicio que elijas.
 ## 6. Con quién se comparten tus datos
 
 **Con nadie.** HabitFlow no comparte, transfiere ni vende datos personales a
-terceros, porque no recopilamos ni transmitimos ninguno. Tampoco integramos SDKs
+terceros, porque no recopilamos ninguno: la App no los envía a SysDragon ni a terceros. Tampoco integramos SDKs
 de publicidad, analítica ni redes sociales. La compra de Premium es una relación
 directa entre tú y Google Play (sección 10).
 
 ## 7. Menores de edad
 
 HabitFlow no está dirigida a recopilar datos de menores, y de hecho no recopila
-datos de ninguna persona. Al no existir recopilación ni transmisión de
-información personal, la app no representa riesgos de privacidad para menores.
+datos de ninguna persona. Al no existir recopilación de información personal por parte de SysDragon, la app no representa riesgos de privacidad para menores.
 
 ## 8. Tus derechos ARCO (LFPDPPP)
 
