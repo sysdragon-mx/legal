@@ -10,12 +10,18 @@ source: HabitFlow/legal/terminos-de-servicio.md
 
 # Términos de Servicio — HabitFlow
 
-**Última actualización:** 14 de diciembre de 2026
+**Última actualización:** 15 de diciembre de 2026
 **Aplica a:** App Store (Apple), Play Store (Google) y sitio web.
 **Aplicación:** HabitFlow (`com.sysdragon.habitflow`).
 
 Al descargar, instalar o usar HabitFlow ("la App"), usted acepta estos Términos
 de Servicio ("Términos"). Si no está de acuerdo, no use la App.
+
+Si compra HabitFlow Premium, además acepta estos Términos de forma expresa al
+completar la compra: antes del botón de pago, la pantalla de Premium le indica
+que al comprar acepta estos Términos y le da acceso a ellos y al Aviso de
+Privacidad. A su compra le aplican los Términos vigentes en la fecha en que la
+realizó, salvo los cambios posteriores que le favorezcan.
 
 ---
 
