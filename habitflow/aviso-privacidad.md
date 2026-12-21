@@ -11,9 +11,9 @@ source: HabitFlow/legal/aviso-privacidad-lfpdppp.md
 # Aviso de Privacidad Simplificado — HabitFlow
 
 *(Conforme a la Ley Federal de Protección de Datos Personales en Posesión de los
-Particulares — LFPDPPP — y su Reglamento)*
+Particulares — LFPDPPP — y su normativa aplicable)*
 
-**Última actualización:** 26 de agosto de 2026
+**Última actualización:** 14 de diciembre de 2026
 **Aplicación:** HabitFlow (`com.sysdragon.habitflow`)
 
 ---
@@ -24,63 +24,103 @@ Particulares — LFPDPPP — y su Reglamento)*
 SYS230802UBA, es la responsable del tratamiento de sus datos personales.
 Correo de contacto: **soporte@sysdragon.mx**. Sitio web: https://legal.sysdragon.mx.
 
-## Datos que tratamos
+## Datos que se guardan en su dispositivo
 
-**Ninguno.** HabitFlow es una aplicación offline-first. Toda la información que
-usted registra —hábitos, registros de cumplimiento (check-ins), rachas,
-recordatorios y preferencias— se almacena **exclusivamente de forma local en su
-dispositivo** (base de datos SQLite). **SysDragon no recopila, transmite ni
-tiene acceso a ninguno de estos datos.** La app no requiere cuenta ni inicio de
-sesión.
+HabitFlow es una aplicación offline-first. Toda la información que usted
+registra —hábitos, registros de cumplimiento (check-ins), rachas,
+recordatorios y preferencias— se almacena **de forma local en su dispositivo**
+(base de datos SQLite). **La App no envía estos datos a SysDragon ni a
+terceros, y SysDragon no tiene acceso a ellos.** La App no requiere cuenta ni
+inicio de sesión. SysDragon no opera ningún servidor para la App.
+
+## Compra de HabitFlow Premium (solo Android)
+
+Si usted compra o restaura **HabitFlow Premium**, el pago lo procesa **Google
+Play**, no SysDragon. En ese caso:
+
+- **Lo que la App recibe de Google Play y guarda en su dispositivo:** el
+  identificador del producto comprado, el **token de compra**, la fecha de la
+  compra, su **estado** (pendiente, completada o confirmada) y la firma digital
+  de la compra que entrega Google Play. Se usan **únicamente para saber si
+  Premium está activo** en su dispositivo y para confirmar la compra ante
+  Google Play.
+- Estos datos se guardan **en su dispositivo**, junto con las preferencias de
+  la App. **La App no los envía a SysDragon** y no se incluyen en los archivos
+  que usted exporta.
+- **SysDragon no recibe ni almacena datos de su tarjeta o método de pago**, ni
+  su nombre o correo de la cuenta de Google. Esos datos los trata **Google**
+  como responsable independiente, conforme a su propio aviso de privacidad
+  (policies.google.com/privacy).
+- Como desarrollador, SysDragon puede consultar en la consola y en los
+  informes de Google Play la **información de las transacciones** que Google
+  pone a disposición de los desarrolladores (por ejemplo, número de pedido,
+  producto, fecha, precio, estado y la región del comprador). La usamos
+  solamente para cumplir obligaciones contables y fiscales y para atender
+  solicitudes de soporte o de reembolso que usted nos haga; no la usamos para
+  mercadotecnia ni para elaborar perfiles.
+
+## Cuándo se comunica la App con Google Play
+
+La App no se conecta a servidores de SysDragon ni de terceros. Solo para
+Premium se comunica con **Google Play** en su dispositivo, que a su vez usa
+internet: (a) al abrir la pantalla de Premium, para mostrar el precio; (b) al
+tocar **Comprar** o **Restaurar compra**; y (c) al abrir la App,
+**únicamente** si una compra suya quedó pendiente de confirmar ante Google
+Play. Si usted nunca abre la pantalla de Premium, la App no se comunica con
+Google Play.
 
 ## Finalidades
 
-Los datos que usted registra se usan **únicamente dentro de su dispositivo** para
-que la app funcione: llevar el control de sus hábitos, calcular rachas y mostrar
-recordatorios locales. No existen finalidades secundarias, ni mercadotecnia, ni
-elaboración de perfiles.
+Los datos que usted registra se usan **dentro de su dispositivo** para que la
+App funcione: llevar el control de sus hábitos, calcular rachas, mostrar
+recordatorios locales y, en su caso, saber si Premium está activo. No existen
+finalidades secundarias, ni mercadotecnia, ni elaboración de perfiles.
 
-## Recordatorios, permisos y exportación
+## Recordatorios, permisos, exportación y respaldo
 
 - Los **recordatorios** son **notificaciones locales** programadas en su
   dispositivo; no son notificaciones push y no pasan por ningún servidor. Tanto
   en Android 13 y posteriores como en iOS, el sistema operativo le pedirá
   permiso para mostrarlas la primera vez que active un recordatorio.
-- **Permisos:** en Android la app declara únicamente el permiso de
-  notificaciones (`POST_NOTIFICATIONS`), el de reprogramar los recordatorios
-  tras reiniciar el dispositivo (`RECEIVE_BOOT_COMPLETED`) y el de acceso a la
-  red (`INTERNET`), este último declarado por una librería de terceros y no
-  utilizado por la app, que no realiza conexiones a internet. Ninguno da acceso
-  a información personal. La app **no solicita** ubicación, contactos, cámara,
-  micrófono, fotos ni calendario.
-- La **exportación de datos** —disponible en formato **CSV** y en formato
-  **JSON**, este último con el conjunto completo de sus hábitos y registros— es
-  una acción local que usted inicia; el archivo se genera en su dispositivo y
-  SysDragon no lo recibe.
+- **Permisos:** en Android la App declara el permiso de notificaciones
+  (`POST_NOTIFICATIONS`), el de reprogramar los recordatorios tras reiniciar el
+  dispositivo (`RECEIVE_BOOT_COMPLETED`), el de acceso a la red (`INTERNET`),
+  declarado por librerías de terceros (la App no se conecta a servidores
+  propios ni de terceros), y el de
+  facturación de Google Play (`com.android.vending.BILLING`), necesario para
+  comprar Premium. Ninguno da acceso a información personal. La App **no
+  solicita** ubicación, contactos, cámara, micrófono, fotos ni calendario.
+- La **exportación de datos** —en formato **CSV** o **JSON**— es una acción
+  local que usted inicia; el archivo se genera en su dispositivo y SysDragon no
+  lo recibe.
+- **Respaldo del sistema operativo:** si usted tiene activado el respaldo de su
+  dispositivo (por ejemplo, el de Google en Android o iCloud en iOS), el sistema
+  puede incluir los datos de la App en ese respaldo, bajo su cuenta y conforme
+  a las políticas de Google o Apple. SysDragon no tiene acceso a ese respaldo.
 
 ## Transferencias
 
-**No realizamos transferencias de datos personales a terceros**, ya que no
-recopilamos ni transmitimos información fuera de su dispositivo.
+**SysDragon no transfiere sus datos personales a terceros.** El pago de
+Premium es una relación directa entre usted y Google Play.
 
 ## Derechos ARCO
 
 Usted tiene derecho a **Acceder, Rectificar, Cancelar u Oponerse (ARCO)** al
-tratamiento de sus datos. Dado que todos los datos residen en su dispositivo,
-puede ejercerlos directamente: consultarlos, editarlos o eliminarlos desde la
-app, o borrarlos por completo desinstalando la aplicación o limpiando sus datos
-desde los ajustes del sistema operativo. SysDragon no conserva copia alguna de
-esos datos, por lo que no puede consultarlos, modificarlos ni eliminarlos por
-usted: el ejercicio de estos derechos ocurre por completo en su dispositivo.
-Para cualquier aclaración sobre sus derechos ARCO, escriba a
-**soporte@sysdragon.mx**.
+tratamiento de sus datos. Como sus datos residen en su dispositivo, puede
+ejercerlos directamente: consultarlos, editarlos o eliminarlos desde la App,
+o borrarlos por completo desinstalando la aplicación o limpiando sus datos
+desde los ajustes del sistema operativo (y, en su caso, desde la configuración
+del respaldo de su cuenta). Borrar los datos de la App también borra el
+registro local de Premium; puede recuperarlo con "Restaurar compra". Respecto
+de la información de transacciones que Google pone a nuestra disposición, o
+para cualquier aclaración, escriba a **soporte@sysdragon.mx**. Los datos de
+su cuenta de Google y de su método de pago se gestionan ante Google.
 
 ## Cambios al aviso
 
 Cualquier modificación a este Aviso de Privacidad se publicará en
-https://legal.sysdragon.mx/habitflow/aviso-privacidad/ y en las fichas de App Store y Play Store. Si en el futuro
-se habilita un plan de pago (Fase 2) con funciones que impliquen tratamiento de
-datos fuera del dispositivo, este aviso se actualizará antes de activarlas.
+https://legal.sysdragon.mx/habitflow/aviso-privacidad/ y en las fichas de App
+Store y Play Store, con la fecha de última actualización al inicio.
 
 ---
 
